@@ -10,7 +10,7 @@ Figure 1: Example SSID
 
 ## Web Control 
 
-After you connect to your device open the following ip address in your browser: 192.168.4.1 to load
+After you connect to your device open the following IP address in your browser: **192.168.4.1** to load
 the Firmware web page.
 - **Control**:    Real time interactive control of the motor
 - **Schedule**:    Queue movement commands and play the demo command queue
