@@ -6,6 +6,8 @@ control and device conguration.
 Note: The last four digits help differentiate each controller. Your device will have a different set of
 digits at the end of the SSID 
 
+![OpenMYR WiFi SSID](/images/Example-OpenMYR-WiFi-SSID.png) 
+
 Figure 1: Example SSID
 
 ## Web Control 
