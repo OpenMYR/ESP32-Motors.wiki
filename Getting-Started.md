@@ -1,12 +1,10 @@
 ## Connecting to your device 
 
-The OpenMYR Firmware operates as an WiFi station by default. Each ESP12.3 has its own SSID.
-After being powered you will see a SSID similar to below. Connect to this network for motor
-control and device conguration.
-Note: The last four digits help differentiate each controller. Your device will have a different set of
-digits at the end of the SSID 
+The OpenMYR Firmware operates as an WiFi station by default. Each device has its own SSID.
+After being powered you will see a SSID similar to below. Connect to this network for motor control and device configuration.
+Note: The last four digits help differentiate each controller. Your device will have a different set of digits at the end of the SSID 
 
-![OpenMYR WiFi SSID](/images/Example-OpenMYR-WiFi-SSID.png) 
+[[/images/Example-OpenMYR-WiFi-SSID.png|OpenMYR WiFi SSID]] 
 
 Figure 1: Example SSID
 
